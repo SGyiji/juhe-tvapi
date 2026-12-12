@@ -16,26 +16,6 @@
             "api": "https://cj.lziapi.com/api.php/provide/vod/",
             "detail": "https://cj.lziapi.com"
         },
-        "🚀游魂┃PG_索尼资源": {
-            "name": "🚀游魂┃PG·索尼┃资源",
-            "api": "https://suoniapi.com/api.php/provide/vod/from/snm3u8/",
-            "detail": "https://suoniapi.com"
-        },
-        "🚀游魂┃东篱_天堂": {
-            "name": "🚀游魂┃东篱·🍀｜天堂｜采集",
-            "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/m3u8/",
-            "detail": "http://caiji.dyttzyapi.com"
-        },
-        "🚀游魂┃牛播一_暴风": {
-            "name": "🚀游魂┃牛播一·暴风",
-            "api": "https://bfzyapi.com/api.php/provide/vod",
-            "detail": "https://bfzyapi.com"
-        },
-        "🚀游魂┃牛播一_IK": {
-            "name": "🚀游魂┃牛播一·IK",
-            "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/",
-            "detail": "https://ikunzyapi.com"
-        },
         "🚀游魂┃哈基米_pansoui": {
             "name": "🚀游魂┃哈基米·盘搜|集合",
             "api": "http://so.yinpai.xyz/wanpan.php?type=quark|uc|baidu|tianyi|xunlei|123",
@@ -56,6 +36,11 @@
             "api": "https://360zy.com/api.php/provide/vod",
             "detail": "https://360zy.com"
         },
+        "🚀游魂┃哈基米_cj_暴风资源": {
+            "name": "🚀游魂┃哈基米·🧞暴风┃短剧",
+            "api": "https://bfzyapi.com/api.php/provide/vod",
+            "detail": "https://bfzyapi.com"
+        },
         "🚀游魂┃哈基米_量子资源": {
             "name": "🚀游魂┃哈基米·🌼量子┃影视🌼",
             "api": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
@@ -75,11 +60,6 @@
             "name": "🚀游魂┃哈基米·🌼虎牙┃采集🌼",
             "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8",
             "detail": "https://www.huyaapi.com"
-        },
-        "🚀游魂┃哈基米_百度采集": {
-            "name": "🚀游魂┃哈基米·🌼百度┃采集🌼",
-            "api": "https://api.apibdzy.com/api.php/provide/vod/",
-            "detail": "https://api.apibdzy.com"
         },
         "🚀游魂┃哈基米_如意资源": {
             "name": "🚀游魂┃哈基米·🌼如意┃影视🌼",
@@ -115,6 +95,16 @@
             "name": "🚀游魂┃二月红·🍀┃非凡┃资源",
             "api": "http://ffzy5.tv/api.php/provide/vod",
             "detail": "http://ffzy5.tv"
+        },
+        "🚀游魂┃牛播一_IK": {
+            "name": "🚀游魂┃牛播一·IK",
+            "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/",
+            "detail": "https://ikunzyapi.com"
+        },
+        "🚀游魂┃东篱_天堂": {
+            "name": "🚀游魂┃东篱·🍀｜天堂｜采集",
+            "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/m3u8/",
+            "detail": "http://caiji.dyttzyapi.com"
         }
     },
     "sites": [
@@ -140,42 +130,6 @@
             "key": "🚀游魂┃真心_量子",
             "name": "🚀游魂┃真心·量子",
             "api": "https://cj.lziapi.com/api.php/provide/vod/",
-            "type": 1,
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "🚀游魂┃PG_索尼资源",
-            "name": "🚀游魂┃PG·索尼┃资源",
-            "api": "https://suoniapi.com/api.php/provide/vod/from/snm3u8/",
-            "type": 1,
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "🚀游魂┃东篱_天堂",
-            "name": "🚀游魂┃东篱·🍀｜天堂｜采集",
-            "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/m3u8/",
-            "type": 1,
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "🚀游魂┃牛播一_暴风",
-            "name": "🚀游魂┃牛播一·暴风",
-            "api": "https://bfzyapi.com/api.php/provide/vod",
-            "type": 1,
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "🚀游魂┃牛播一_IK",
-            "name": "🚀游魂┃牛播一·IK",
-            "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/",
             "type": 1,
             "searchable": 1,
             "quickSearch": 1,
@@ -218,6 +172,15 @@
             "filterable": 1
         },
         {
+            "key": "🚀游魂┃哈基米_cj_暴风资源",
+            "name": "🚀游魂┃哈基米·🧞暴风┃短剧",
+            "api": "https://bfzyapi.com/api.php/provide/vod",
+            "type": 1,
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
             "key": "🚀游魂┃哈基米_量子资源",
             "name": "🚀游魂┃哈基米·🌼量子┃影视🌼",
             "api": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
@@ -248,15 +211,6 @@
             "key": "🚀游魂┃哈基米_虎牙",
             "name": "🚀游魂┃哈基米·🌼虎牙┃采集🌼",
             "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8",
-            "type": 1,
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "🚀游魂┃哈基米_百度采集",
-            "name": "🚀游魂┃哈基米·🌼百度┃采集🌼",
-            "api": "https://api.apibdzy.com/api.php/provide/vod/",
             "type": 1,
             "searchable": 1,
             "quickSearch": 1,
@@ -320,6 +274,24 @@
             "key": "🚀游魂┃二月红_feifan",
             "name": "🚀游魂┃二月红·🍀┃非凡┃资源",
             "api": "http://ffzy5.tv/api.php/provide/vod",
+            "type": 1,
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "🚀游魂┃牛播一_IK",
+            "name": "🚀游魂┃牛播一·IK",
+            "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/",
+            "type": 1,
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "🚀游魂┃东篱_天堂",
+            "name": "🚀游魂┃东篱·🍀｜天堂｜采集",
+            "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/m3u8/",
             "type": 1,
             "searchable": 1,
             "quickSearch": 1,
